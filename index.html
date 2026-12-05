@@ -87,5 +87,21 @@
   </section>
   <footer><div><b>ANIME INSIGHT</b><span>Proyecto académico · Ingeniería en Sistemas · 2026</span></div><div><span>Prototipo estadístico · Sin IA</span><span id="lastUpdated">Base de datos local · sin consultas externas</span></div></footer>
 </main>
+<dialog id="animeDialog" class="anime-dialog" aria-labelledby="dialogTitle">
+  <div class="dialog-shell">
+    <button id="closeDialog" class="dialog-close" type="button" aria-label="Cerrar ficha">×</button>
+    <div class="dialog-poster-wrap"><img id="dialogPoster" src="" alt=""></div>
+    <div class="dialog-content">
+      <p class="eyebrow">FICHA DEL ANIME</p>
+      <h2 id="dialogTitle"></h2>
+      <p id="dialogJapanese" class="dialog-japanese"></p>
+      <div id="dialogTags" class="tags dialog-tags"></div>
+      <div class="dialog-facts"><span id="dialogYear"></span><span id="dialogSeason"></span></div>
+      <h3>Sinopsis</h3>
+      <p id="dialogSynopsis" class="dialog-synopsis"></p>
+      <a id="dialogMal" class="button ghost dialog-link" href="#" target="_blank" rel="noopener">Consultar ficha de referencia ↗</a>
+    </div>
+  </div>
+</dialog>
 <script src="app.js"></script>
 </body></html>

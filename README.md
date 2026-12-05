@@ -29,3 +29,11 @@ Sube todos los archivos y carpetas a la raíz del repositorio. En Settings → P
 ## Referencias para recopilar datos reales
 - https://myanimelist.net/
 - https://aja.gr.jp/english/japan-anime-data
+
+
+## Corrección de portadas
+Las rutas de `data.json` apuntan a archivos JPG incluidos en `assets/posters/`. No se realizan solicitudes a APIs externas para cargar el catálogo, las métricas ni las portadas. Para probarlo localmente, sirve esta carpeta con un servidor estático (por ejemplo, la extensión Live Server de VS Code); abrir `index.html` directamente con `file://` puede bloquear `fetch()` de `data.json` en el navegador.
+
+
+## Fichas de anime
+Cada tarjeta del catálogo es interactiva: al hacer clic (o enfocarla con teclado y pulsar Enter) se abre una ficha local con sinopsis, título japonés, géneros, año y temporada. Las sinopsis están almacenadas en `data.json`; no se consulta ninguna API externa.

@@ -12,13 +12,14 @@
     "season": "Primavera",
     "seasonKey": "spring",
     "mal": "https://myanimelist.net/anime/16498",
-    "poster": "assets/posters/attack-on-titan.jpg",
+    "poster": "./assets/posters/attack-on-titan.jpg",
     "score": 9.05,
     "members": 3650000,
     "favorites": 185000,
     "scored_by": 2450000,
     "source": "Datos locales de demostración (simulados)",
-    "dataType": "simulated"
+    "dataType": "simulated",
+    "synopsis": "La humanidad vive recluida tras enormes murallas para protegerse de los titanes, criaturas gigantes que devoran personas. Cuando una de las murallas cae, Eren Jaeger y sus amigos se ven arrastrados a una lucha por sobrevivir y descubrir la verdad sobre ese mundo."
   },
   {
     "id": 44511,
@@ -33,13 +34,14 @@
     "season": "Otoño",
     "seasonKey": "fall",
     "mal": "https://myanimelist.net/anime/44511",
-    "poster": "assets/posters/chainsaw-man.jpg",
+    "poster": "./assets/posters/chainsaw-man.jpg",
     "score": 8.45,
     "members": 2100000,
     "favorites": 72000,
     "scored_by": 1250000,
     "source": "Datos locales de demostración (simulados)",
-    "dataType": "simulated"
+    "dataType": "simulated",
+    "synopsis": "Denji es un joven que vive endeudado y trabaja como cazador de demonios junto a Pochita, su pequeño compañero demonio. Tras una traición que cambia su vida, ambos se fusionan y Denji obtiene poderes extraordinarios, entrando al servicio de una organización dedicada a combatir demonios."
   },
   {
     "id": 40748,
@@ -54,13 +56,14 @@
     "season": "Otoño",
     "seasonKey": "fall",
     "mal": "https://myanimelist.net/anime/40748",
-    "poster": "assets/posters/jujutsu-kaisen.jpg",
+    "poster": "./assets/posters/jujutsu-kaisen.jpg",
     "score": 8.55,
     "members": 3200000,
     "favorites": 145000,
     "scored_by": 2050000,
     "source": "Datos locales de demostración (simulados)",
-    "dataType": "simulated"
+    "dataType": "simulated",
+    "synopsis": "Yuji Itadori, un estudiante con una fuerza física excepcional, entra en contacto con un objeto maldito que atrae criaturas peligrosas. Para proteger a sus compañeros, termina involucrado en el mundo de los hechiceros y las maldiciones después de convertirse en el recipiente de una poderosa entidad."
   },
   {
     "id": 20,
@@ -75,13 +78,14 @@
     "season": "Otoño",
     "seasonKey": "fall",
     "mal": "https://myanimelist.net/anime/20",
-    "poster": "assets/posters/naruto.jpg",
+    "poster": "./assets/posters/naruto.jpg",
     "score": 8.05,
     "members": 2900000,
     "favorites": 95000,
     "scored_by": 1650000,
     "source": "Datos locales de demostración (simulados)",
-    "dataType": "simulated"
+    "dataType": "simulated",
+    "synopsis": "Naruto Uzumaki es un joven ninja de la Aldea Oculta de la Hoja que sueña con convertirse en Hokage, el líder de su comunidad. Mientras entrena y realiza misiones con su equipo, busca ganarse el reconocimiento de los demás y construir vínculos con quienes lo rodean."
   },
   {
     "id": 21,
@@ -96,13 +100,14 @@
     "season": "Otoño",
     "seasonKey": "fall",
     "mal": "https://myanimelist.net/anime/21",
-    "poster": "assets/posters/one-piece.jpg",
+    "poster": "./assets/posters/one-piece.jpg",
     "score": 8.7,
     "members": 2250000,
     "favorites": 180000,
     "scored_by": 1320000,
     "source": "Datos locales de demostración (simulados)",
-    "dataType": "simulated"
+    "dataType": "simulated",
+    "synopsis": "Monkey D. Luffy sueña con convertirse en el Rey de los Piratas y encontrar el legendario tesoro conocido como One Piece. Con su tripulación, los Sombrero de Paja, recorre mares y territorios desconocidos mientras enfrenta adversarios y ayuda a distintas comunidades."
   },
   {
     "id": 39195,
@@ -118,13 +123,14 @@
     "season": "Otoño",
     "seasonKey": "fall",
     "mal": "https://myanimelist.net/anime/39195",
-    "poster": "assets/posters/beastars.jpg",
+    "poster": "./assets/posters/beastars.jpg",
     "score": 7.75,
     "members": 620000,
     "favorites": 18000,
     "scored_by": 310000,
     "source": "Datos locales de demostración (simulados)",
-    "dataType": "simulated"
+    "dataType": "simulated",
+    "synopsis": "En una sociedad habitada por animales antropomórficos, herbívoros y carnívoros conviven bajo una tensión constante. Legoshi, un lobo gris reservado que estudia en la Academia Cherryton, se enfrenta a sus propios instintos y sentimientos después de conocer a Haru, una pequeña coneja."
   },
   {
     "id": 37999,
@@ -139,13 +145,14 @@
     "season": "Invierno",
     "seasonKey": "winter",
     "mal": "https://myanimelist.net/anime/37999",
-    "poster": "assets/posters/kaguya-sama.jpg",
+    "poster": "./assets/posters/kaguya-sama.jpg",
     "score": 8.4,
     "members": 1150000,
     "favorites": 39000,
     "scored_by": 690000,
     "source": "Datos locales de demostración (simulados)",
-    "dataType": "simulated"
+    "dataType": "simulated",
+    "synopsis": "En la Academia Shuchiin, Kaguya Shinomiya y Miyuki Shirogane sienten algo el uno por el otro, pero su orgullo les impide confesarlo. Ambos convierten el romance en una serie de ingeniosas estrategias y enfrentamientos psicológicos para conseguir que el otro se declare primero."
   },
   {
     "id": 32281,
@@ -160,13 +167,14 @@
     "season": "Verano",
     "seasonKey": "summer",
     "mal": "https://myanimelist.net/anime/32281",
-    "poster": "assets/posters/your-name.jpg",
+    "poster": "./assets/posters/your-name.jpg",
     "score": 8.85,
     "members": 2450000,
     "favorites": 85000,
     "scored_by": 1480000,
     "source": "Datos locales de demostración (simulados)",
-    "dataType": "simulated"
+    "dataType": "simulated",
+    "synopsis": "Mitsuha, una estudiante que vive en un pueblo rural, y Taki, un estudiante de Tokio, comienzan a intercambiar sus cuerpos de manera misteriosa mientras duermen. Al intentar comprender el fenómeno y encontrarse, descubren que sus vidas están conectadas por algo mucho más grande."
   },
   {
     "id": 20583,
@@ -181,13 +189,14 @@
     "season": "Primavera",
     "seasonKey": "spring",
     "mal": "https://myanimelist.net/anime/20583",
-    "poster": "assets/posters/haikyuu.jpg",
+    "poster": "./assets/posters/haikyuu.jpg",
     "score": 8.45,
     "members": 1750000,
     "favorites": 52000,
     "scored_by": 980000,
     "source": "Datos locales de demostración (simulados)",
-    "dataType": "simulated"
+    "dataType": "simulated",
+    "synopsis": "Shoyo Hinata se enamora del voleibol después de ver jugar a un equipo escolar en televisión. Aunque es de baja estatura, se esfuerza por convertirse en un gran jugador y entra al instituto Karasuno, donde deberá aprender a trabajar en equipo con antiguos rivales y nuevos compañeros."
   },
   {
     "id": 52991,
@@ -202,12 +211,13 @@
     "season": "Otoño",
     "seasonKey": "fall",
     "mal": "https://myanimelist.net/anime/52991",
-    "poster": "assets/posters/frieren.jpg",
+    "poster": "./assets/posters/frieren.jpg",
     "score": 9.3,
     "members": 1450000,
     "favorites": 68000,
     "scored_by": 920000,
     "source": "Datos locales de demostración (simulados)",
-    "dataType": "simulated"
+    "dataType": "simulated",
+    "synopsis": "Tras la derrota del Rey Demonio, la maga elfa Frieren emprende un viaje para comprender mejor a los seres humanos y los recuerdos que dejó su antigua aventura. Acompañada por nuevos aprendices, recorre lugares conocidos y descubre el valor del tiempo y de los vínculos."
   }
 ]

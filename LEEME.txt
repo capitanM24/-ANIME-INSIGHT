@@ -1,0 +1,13 @@
+Coloca aquí los 10 pósteres del catálogo. Usa exactamente estos nombres:
+attack-on-titan.jpg
+chainsaw-man.jpg
+jujutsu-kaisen.jpg
+naruto.jpg
+one-piece.jpg
+beastars.jpg
+kaguya-sama.jpg
+your-name.jpg
+haikyuu.jpg
+frieren.jpg
+
+Los archivos pueden ser JPG, PNG o WEBP, pero si cambias la extensión recuerda actualizar el campo poster correspondiente en data.json.

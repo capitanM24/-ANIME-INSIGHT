@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b1020">
+  <meta name="description" content="Prototipo académico de análisis de indicadores de audiencia y demanda para la planificación estratégica de estrenos de anime.">
+  <title>Anime Insight | Planificación estratégica</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site-header">
+  <a class="brand" href="#inicio" aria-label="Anime Insight inicio"><span class="brand-icon">AI</span><span><b>ANIME INSIGHT</b><small>STRATEGIC RELEASE ANALYTICS</small></span></a>
+  <nav><a href="#catalogo">Catálogo</a><a href="#analisis">Análisis</a><a href="#metodologia">Metodología</a></nav>
+  <span class="status-pill"><i></i> PROTOTIPO ACADÉMICO</span>
+</header>
+<main id="inicio">
+  <section class="hero">
+    <div class="hero-copy">
+      <p class="eyebrow">SISTEMA DE PLANIFICACIÓN ESTRATÉGICA</p>
+      <h1>Decisiones basadas<br>en <em>datos de audiencia.</em></h1>
+      <p class="hero-lead">Una herramienta exploratoria para comparar popularidad, géneros y temporadas de estreno, y apoyar la planificación comercial de nuevas temporadas de anime.</p>
+      <div class="hero-actions"><a class="button primary" href="#analisis">Explorar análisis <span>↘</span></a><a class="text-link" href="#metodologia">Conocer la metodología</a></div>
+    </div>
+    <div class="hero-visual" aria-label="Resumen de la muestra">
+      <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+      <div class="hero-center"><span>10</span><small>ANIMES<br>ANALIZADOS</small></div>
+      <span class="orbit-label label-a">POPULARIDAD</span><span class="orbit-label label-b">GÉNEROS</span><span class="orbit-label label-c">ESTACIONALIDAD</span>
+    </div>
+  </section>
+  <section class="notice-bar"><span class="notice-icon">i</span><p><b>Versión 1.1 · Base local sin API.</b> El catálogo, las métricas de demostración y las portadas ilustrativas están incluidos en el proyecto. Los valores numéricos son simulados; no representan estadísticas oficiales.</p><span class="api-status" id="apiStatus">Preparando datos…</span></section>
+  <section class="filter-panel" aria-label="Filtros">
+    <div class="filter-heading"><div><p class="eyebrow">EXPLORADOR DE DATOS</p><h2>Configura tu análisis</h2></div><button id="resetFilters" class="button ghost">Restablecer filtros ↺</button></div>
+    <div class="filters">
+      <label>GÉNERO<select id="genreFilter"><option value="Todos">Todos los géneros</option></select></label>
+      <label>TEMPORADA<select id="seasonFilter"><option value="Todas">Todas las temporadas</option><option>Invierno</option><option>Primavera</option><option>Verano</option><option>Otoño</option></select></label>
+      <label>ORDENAR POR<select id="sortFilter"><option value="members">Popularidad · miembros</option><option value="score">Calificación</option><option value="favorites">Favoritos</option><option value="name">Nombre</option></select></label>
+      <span class="api-status">LECTURA LOCAL</span>
+    </div>
+  </section>
+  <section class="kpi-grid" aria-label="Indicadores generales">
+    <article class="kpi-card"><span class="kpi-label">TÍTULOS EN LA MUESTRA</span><strong id="kpiCount">10</strong><small>Según los filtros seleccionados</small><span class="kpi-mark">01</span></article>
+    <article class="kpi-card"><span class="kpi-label">CALIFICACIÓN MEDIA</span><strong id="kpiScore">—</strong><small>Escala comunitaria de 0 a 10</small><span class="kpi-mark">02</span></article>
+    <article class="kpi-card"><span class="kpi-label">MIEMBROS REGISTRADOS</span><strong id="kpiMembers">—</strong><small>Usuarios que añadieron títulos a MAL</small><span class="kpi-mark">03</span></article>
+    <article class="kpi-card"><span class="kpi-label">FAVORITOS REGISTRADOS</span><strong id="kpiFavorites">—</strong><small>Preferencia declarada en MAL</small><span class="kpi-mark">04</span></article>
+  </section>
+  <section id="catalogo" class="content-section">
+    <div class="section-heading"><div><p class="eyebrow">01 / BASE DE ESTUDIO</p><h2>Catálogo de animes</h2><p>Diez títulos de referencia con géneros y datos de estreno.</p></div><span class="result-count" id="resultCount">10 RESULTADOS</span></div>
+    <div id="animeGrid" class="anime-grid"></div>
+  </section>
+  <section id="analisis" class="content-section">
+    <div class="section-heading"><div><p class="eyebrow">02 / ANÁLISIS COMPARATIVO</p><h2>Indicadores y tendencias</h2><p>Explora cómo se distribuyen los indicadores dentro de la muestra seleccionada.</p></div></div>
+    <div class="analysis-grid">
+      <article class="chart-card"><div class="chart-heading"><div><span class="chart-index">A</span><div><h3>Calificación por anime</h3><p>Valoración media comunitaria</p></div></div><span class="chart-unit">ESCALA 0–10</span></div><div id="ratingChart" class="horizontal-chart"></div><p class="chart-footnote">Los títulos sin calificación disponible se muestran sin barra.</p></article>
+      <article class="chart-card"><div class="chart-heading"><div><span class="chart-index">B</span><div><h3>Popularidad por anime</h3><p>Miembros (valor de demostración)</p></div></div><span class="chart-unit">VALORES SIMULADOS</span></div><div id="membersChart" class="horizontal-chart"></div><p class="chart-footnote">Miembros no equivale a visualizaciones o espectadores únicos.</p></article>
+      <article class="chart-card"><div class="chart-heading"><div><span class="chart-index">C</span><div><h3>Comparación por temporada</h3><p>Calificación media según estreno inicial</p></div></div><span class="chart-unit">PROMEDIO</span></div><div id="seasonChart" class="season-chart"></div><p class="chart-footnote">La cantidad de títulos por temporada es desigual; interpretar con cautela.</p></article>
+      <article class="chart-card"><div class="chart-heading"><div><span class="chart-index">D</span><div><h3>Distribución por género</h3><p>Número de títulos asociados a cada género</p></div></div><span class="chart-unit">TÍTULOS</span></div><div id="genreChart" class="genre-chart"></div><p class="chart-footnote">Un mismo anime puede pertenecer a varios géneros.</p></article>
+    </div>
+  </section>
+  <section class="content-section">
+    <div class="section-heading"><div><p class="eyebrow">03 / INTERPRETACIÓN</p><h2>Lectura estratégica</h2><p>Resumen descriptivo generado mediante reglas estadísticas simples.</p></div></div>
+    <div class="insight-grid">
+      <article class="insight-card accent-card"><span class="insight-kicker">TEMPORADA DESTACADA EN LA MUESTRA</span><h3 id="bestSeason">Pendiente de datos</h3><p id="seasonInsight">Se mostrará una comparación cuando existan calificaciones disponibles.</p></article>
+      <article class="insight-card"><span class="insight-kicker">GÉNERO CON MAYOR PRESENCIA</span><h3 id="topGenre">Pendiente de datos</h3><p id="genreInsight">Se identificará el género con más títulos dentro del catálogo filtrado.</p></article>
+      <article class="insight-card"><span class="insight-kicker">CRITERIO DE USO</span><h3>No es una predicción</h3><p>Los resultados describen la muestra. No permiten asegurar el éxito de un estreno ni establecer causalidad entre estación y demanda.</p></article>
+    </div>
+  </section>
+  <section class="content-section">
+    <div class="section-heading"><div><p class="eyebrow">04 / REGISTRO</p><h2>Tabla de indicadores</h2><p>Datos locales incluidos en el prototipo; los valores numéricos son simulados.</p></div><button id="downloadCsv" class="button ghost">Descargar CSV ↓</button></div>
+    <div class="table-wrap"><table><thead><tr><th>ANIME</th><th>GÉNEROS</th><th>ESTRENO</th><th>CALIFICACIÓN</th><th>MIEMBROS</th><th>FAVORITOS</th><th>USUARIOS QUE CALIFICARON</th><th>REFERENCIA</th></tr></thead><tbody id="dataRows"></tbody></table></div>
+  </section>
+  <section id="metodologia" class="content-section methodology">
+    <div class="section-heading"><div><p class="eyebrow">05 / DOCUMENTACIÓN</p><h2>Metodología y fuentes</h2><p>Cómo se obtienen, procesan e interpretan los datos.</p></div></div>
+    <div class="method-grid">
+      <article><span class="method-number">01</span><h3>Obtención de datos</h3><p>El archivo data.json contiene los diez títulos, géneros, temporadas e indicadores numéricos de demostración. Las portadas ilustrativas se guardan en assets/posters/. El sitio no realiza solicitudes a APIs externas.</p></article>
+      <article><span class="method-number">02</span><h3>Procesamiento estadístico</h3><p>Se aplican filtros por género y temporada, promedios aritméticos, sumas de indicadores y agrupaciones por estación. Los valores ausentes se excluyen de los promedios, no se sustituyen por cero.</p></article>
+      <article><span class="method-number">03</span><h3>Contexto de la industria</h3><p>Los informes de la Association of Japanese Animations (AJA) pueden incorporarse como contexto macroeconómico en una fase posterior. No se han mezclado cifras externas con esta muestra simulada.</p></article>
+      <article><span class="method-number">04</span><h3>Alcances y limitaciones</h3><p>La muestra es exploratoria, pequeña y no aleatoria. Los indicadores numéricos de esta versión son ficticios y sirven para probar el funcionamiento de filtros, gráficos y exportación. No deben citarse como resultados reales ni como datos de MyAnimeList.</p></article>
+    </div>
+    <div class="sources-box"><h3>Referencias para la siguiente etapa</h3><ul>
+      <li><a href="https://myanimelist.net/" target="_blank" rel="noopener">MyAnimeList · Fichas de referencia de cada anime</a></li>
+      <li><a href="https://aja.gr.jp/english/japan-anime-data" target="_blank" rel="noopener">Association of Japanese Animations · Anime Industry Data</a></li>
+    </ul><p class="small-note">Las cifras de esta versión son datos simulados de demostración, almacenados en data.json. Las portadas son ilustraciones vectoriales locales, no pósteres oficiales. El sitio funciona sin conexión a APIs externas; los enlaces de referencia solo se abren si el usuario los selecciona.</p></div>
+  </section>
+  <footer><div><b>ANIME INSIGHT</b><span>Proyecto académico · Ingeniería en Sistemas · 2026</span></div><div><span>Prototipo estadístico · Sin IA</span><span id="lastUpdated">Base de datos local · sin consultas externas</span></div></footer>
+</main>
+<script src="app.js"></script>
+</body></html>

@@ -1,0 +1,213 @@
+[
+  {
+    "id": 16498,
+    "name": "Attack on Titan",
+    "jp": "Shingeki no Kyojin",
+    "genres": [
+      "Acción",
+      "Drama",
+      "Fantasía oscura"
+    ],
+    "year": 2013,
+    "season": "Primavera",
+    "seasonKey": "spring",
+    "mal": "https://myanimelist.net/anime/16498",
+    "poster": "assets/posters/attack-on-titan.svg",
+    "score": 9.05,
+    "members": 3650000,
+    "favorites": 185000,
+    "scored_by": 2450000,
+    "source": "Datos locales de demostración (simulados)",
+    "dataType": "simulated"
+  },
+  {
+    "id": 44511,
+    "name": "Chainsaw Man",
+    "jp": "Chainsaw Man",
+    "genres": [
+      "Acción",
+      "Fantasía oscura",
+      "Sobrenatural"
+    ],
+    "year": 2022,
+    "season": "Otoño",
+    "seasonKey": "fall",
+    "mal": "https://myanimelist.net/anime/44511",
+    "poster": "assets/posters/chainsaw-man.svg",
+    "score": 8.45,
+    "members": 2100000,
+    "favorites": 72000,
+    "scored_by": 1250000,
+    "source": "Datos locales de demostración (simulados)",
+    "dataType": "simulated"
+  },
+  {
+    "id": 40748,
+    "name": "Jujutsu Kaisen",
+    "jp": "Jujutsu Kaisen",
+    "genres": [
+      "Acción",
+      "Fantasía",
+      "Sobrenatural"
+    ],
+    "year": 2020,
+    "season": "Otoño",
+    "seasonKey": "fall",
+    "mal": "https://myanimelist.net/anime/40748",
+    "poster": "assets/posters/jujutsu-kaisen.svg",
+    "score": 8.55,
+    "members": 3200000,
+    "favorites": 145000,
+    "scored_by": 2050000,
+    "source": "Datos locales de demostración (simulados)",
+    "dataType": "simulated"
+  },
+  {
+    "id": 20,
+    "name": "Naruto",
+    "jp": "Naruto",
+    "genres": [
+      "Acción",
+      "Aventura",
+      "Fantasía"
+    ],
+    "year": 2002,
+    "season": "Otoño",
+    "seasonKey": "fall",
+    "mal": "https://myanimelist.net/anime/20",
+    "poster": "assets/posters/naruto.svg",
+    "score": 8.05,
+    "members": 2900000,
+    "favorites": 95000,
+    "scored_by": 1650000,
+    "source": "Datos locales de demostración (simulados)",
+    "dataType": "simulated"
+  },
+  {
+    "id": 21,
+    "name": "One Piece",
+    "jp": "One Piece",
+    "genres": [
+      "Acción",
+      "Aventura",
+      "Fantasía"
+    ],
+    "year": 1999,
+    "season": "Otoño",
+    "seasonKey": "fall",
+    "mal": "https://myanimelist.net/anime/21",
+    "poster": "assets/posters/one-piece.svg",
+    "score": 8.7,
+    "members": 2250000,
+    "favorites": 180000,
+    "scored_by": 1320000,
+    "source": "Datos locales de demostración (simulados)",
+    "dataType": "simulated"
+  },
+  {
+    "id": 39195,
+    "name": "BEASTARS",
+    "jp": "Beastars",
+    "genres": [
+      "Drama",
+      "Romance",
+      "Slice of Life",
+      "Psicológico"
+    ],
+    "year": 2019,
+    "season": "Otoño",
+    "seasonKey": "fall",
+    "mal": "https://myanimelist.net/anime/39195",
+    "poster": "assets/posters/beastars.svg",
+    "score": 7.75,
+    "members": 620000,
+    "favorites": 18000,
+    "scored_by": 310000,
+    "source": "Datos locales de demostración (simulados)",
+    "dataType": "simulated"
+  },
+  {
+    "id": 37999,
+    "name": "Kaguya-sama: Love is War",
+    "jp": "Kaguya-sama wa Kokurasetai",
+    "genres": [
+      "Comedia",
+      "Romance",
+      "Psicológico"
+    ],
+    "year": 2019,
+    "season": "Invierno",
+    "seasonKey": "winter",
+    "mal": "https://myanimelist.net/anime/37999",
+    "poster": "assets/posters/kaguya-sama.svg",
+    "score": 8.4,
+    "members": 1150000,
+    "favorites": 39000,
+    "scored_by": 690000,
+    "source": "Datos locales de demostración (simulados)",
+    "dataType": "simulated"
+  },
+  {
+    "id": 32281,
+    "name": "Your Name",
+    "jp": "Kimi no Na wa.",
+    "genres": [
+      "Romance",
+      "Drama",
+      "Sobrenatural"
+    ],
+    "year": 2016,
+    "season": "Verano",
+    "seasonKey": "summer",
+    "mal": "https://myanimelist.net/anime/32281",
+    "poster": "assets/posters/your-name.svg",
+    "score": 8.85,
+    "members": 2450000,
+    "favorites": 85000,
+    "scored_by": 1480000,
+    "source": "Datos locales de demostración (simulados)",
+    "dataType": "simulated"
+  },
+  {
+    "id": 20583,
+    "name": "Haikyuu!!",
+    "jp": "Haikyuu!!",
+    "genres": [
+      "Deportes",
+      "Comedia",
+      "Drama"
+    ],
+    "year": 2014,
+    "season": "Primavera",
+    "seasonKey": "spring",
+    "mal": "https://myanimelist.net/anime/20583",
+    "poster": "assets/posters/haikyuu.svg",
+    "score": 8.45,
+    "members": 1750000,
+    "favorites": 52000,
+    "scored_by": 980000,
+    "source": "Datos locales de demostración (simulados)",
+    "dataType": "simulated"
+  },
+  {
+    "id": 52991,
+    "name": "Frieren: Beyond Journey's End",
+    "jp": "Sousou no Frieren",
+    "genres": [
+      "Aventura",
+      "Fantasía",
+      "Drama"
+    ],
+    "year": 2023,
+    "season": "Otoño",
+    "seasonKey": "fall",
+    "mal": "https://myanimelist.net/anime/52991",
+    "poster": "assets/posters/frieren.svg",
+    "score": 9.3,
+    "members": 1450000,
+    "favorites": 68000,
+    "scored_by": 920000,
+    "source": "Datos locales de demostración (simulados)",
+    "dataType": "simulated"
+  }
+]
